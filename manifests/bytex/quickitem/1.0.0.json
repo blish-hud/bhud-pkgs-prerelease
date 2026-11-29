@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Quick Item",
+  "namespace": "bytex.quickitem",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "name": "Bytex"
+    }
+  ],
+  "description": "Put bars of inventory items anywhere on screen, in layouts for each character; click one, or press its hotkey, to use it. Off in PvP and WvW.",
+  "dependencies": {
+    "bh.blishhud": "^1.3.0"
+  },
+  "url": "https://github.com/mfdavies7/BlishHud-Modules",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/bytex.quickitem_v1.0.0/bytex.quickitem-1.0.0.bhm",
+  "hash": "B83DD0781D7A5ECEF3377E62E9FC808B5E606F48A7CA9B25E56F11E40D73F1AA"
+}
