@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Obsidian Armor Tracker",
+  "namespace": "arkhett.obsidiantracker",
+  "version": "0.1.2",
+  "contributors": [
+    {
+      "name": "Arcetos"
+    }
+  ],
+  "description": "Tracks your progress toward a light, medium or heavy Obsidian legendary armor set: dailies, timegates, materials, pieces and map gifts.",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "url": "https://github.com/Arkhett/Obsidian-Armor-Tracker",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/arkhett.obsidiantracker_v0.1.2/arkhett.obsidiantracker-0.1.2.bhm",
+  "hash": "5E1304263197CD47170DF85063195A6A4013E3B69B13623BF8D07D0245E97DCB"
+}
