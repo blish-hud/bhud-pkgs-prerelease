@@ -1,0 +1,18 @@
+{
+  "manifest_version": "1",
+  "name": "Wisp",
+  "namespace": "schmevn.wisp",
+  "version": "0.20.2",
+  "contributors": [
+    {
+      "name": "Schmevn"
+    }
+  ],
+  "description": "Enjoy the story without missing the good stuff. Wisp follows your progress, finds nearby achievements you haven't finished, and guides you to them.",
+  "dependencies": {
+    "bh.blishhud": ">=1.0.0"
+  },
+  "url": "https://github.com/evannadeau/gw2-blish-wisp",
+  "location": "https://github.com/blish-hud/bhud-modules/releases/download/schmevn.wisp_v0.20.2/schmevn.wisp-0.20.2.bhm",
+  "hash": "CBA7D1F89754837EE51FB64DB68F374E24F1A550848E2CB8E1850671A25C8C72"
+}
